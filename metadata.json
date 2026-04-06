@@ -1,0 +1,7 @@
+{
+  "name": "CIPT - Industrial IoT & Smart Manufacturing",
+  "description": "Transforming traditional manufacturing into smart factories with advanced IoT solutions, real-time monitoring, and digital operations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

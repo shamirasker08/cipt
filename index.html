@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIPT - Industrial IoT & Smart Manufacturing</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-white text-zinc-900 selection:bg-zinc-900 selection:text-white">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-1 font-bold text-2xl tracking-tighter text-zinc-900">
+                <span>CIPT</span>
+                <div class="relative -mt-4 -ml-1">
+                    <i data-lucide="wifi" class="w-5 h-5 rotate-45"></i>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-500">
+                <a href="#home" class="hover:text-zinc-900 transition-colors">Home</a>
+                <a href="#services" class="hover:text-zinc-900 transition-colors">Services</a>
+                <a href="#solutions" class="hover:text-zinc-900 transition-colors">Solutions</a>
+                <a href="#about" class="hover:text-zinc-900 transition-colors">About Us</a>
+                <a href="#contact" class="bg-zinc-900 text-white px-5 py-2.5 rounded-sm font-bold hover:bg-zinc-800 transition-all flex items-center gap-2">
+                    Request Demo
+                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <button id="menu-toggle" class="md:hidden text-zinc-900">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white absolute top-full left-0 right-0 border-t border-zinc-100 shadow-xl p-6 space-y-4">
+            <a href="#home" class="block text-lg font-medium text-zinc-900">Home</a>
+            <a href="#services" class="block text-lg font-medium text-zinc-500">Services</a>
+            <a href="#solutions" class="block text-lg font-medium text-zinc-500">Solutions</a>
+            <a href="#about" class="block text-lg font-medium text-zinc-500">About Us</a>
+            <a href="#contact" class="block bg-zinc-900 text-white px-5 py-3 rounded-sm text-center font-bold">Request Demo</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="pt-32 pb-20 px-6 bg-zinc-50 min-h-[90vh] flex items-center overflow-hidden">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center relative">
+            <div class="space-y-8 z-10">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-200 text-zinc-600 text-xs font-bold uppercase tracking-widest">
+                    <i data-lucide="settings" class="w-3 h-3"></i>
+                    Industry 4.0 Ready
+                </div>
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tighter leading-tight text-zinc-900">
+                    Transform Your Factory into a <span class="text-zinc-500">Smart Factory</span>
+                </h1>
+                <p class="text-lg md:text-xl text-zinc-600 max-w-lg leading-relaxed">
+                    Digitize your operations, eliminate manual paperwork, and enable real-time monitoring with our advanced Industrial IoT solutions.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="bg-zinc-900 text-white px-8 py-4 rounded-sm font-bold hover:bg-zinc-800 transition-all flex items-center gap-2">
+                        Get Demo <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#services" class="border border-zinc-300 text-zinc-900 px-8 py-4 rounded-sm font-bold hover:bg-zinc-100 transition-all">
+                        Explore Services
+                    </a>
+                </div>
+            </div>
+            <div class="hidden md:block relative">
+                <div class="absolute -top-20 -right-20 w-64 h-64 bg-zinc-200 rounded-full blur-3xl opacity-50"></div>
+                <div class="bg-white p-8 rounded-xl shadow-2xl border border-zinc-100 relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-8">
+                        <h3 class="font-bold text-lg">Live Factory Efficiency</h3>
+                        <span class="text-green-500 font-bold text-sm bg-green-50 px-2 py-1 rounded">+12.5%</span>
+                    </div>
+                    <div id="efficiency-chart" class="h-64 w-full flex items-end gap-2 px-2">
+                        <!-- Chart bars will be injected by JS -->
+                    </div>
+                    <div class="mt-8 grid grid-cols-3 gap-4">
+                        <div class="text-center">
+                            <p class="text-xs text-zinc-400 uppercase font-bold tracking-wider">OEE</p>
+                            <p class="text-xl font-bold text-zinc-900">84%</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-xs text-zinc-400 uppercase font-bold tracking-wider">Downtime</p>
+                            <p class="text-xl font-bold text-zinc-900">12m</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-xs text-zinc-400 uppercase font-bold tracking-wider">Output</p>
+                            <p class="text-xl font-bold text-zinc-900">1.2k</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-20 space-y-4">
+            <h2 class="text-3xl md:text-5xl font-bold tracking-tight">Our Specialized Services</h2>
+            <p class="text-zinc-500 max-w-2xl mx-auto text-lg">Comprehensive digital solutions tailored for the manufacturing industry.</p>
+            <div class="h-1 bg-zinc-900 w-20 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="p-8 border border-zinc-100 rounded-xl hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-zinc-900 text-white rounded-lg flex items-center justify-center mb-6">
+                    <i data-lucide="factory" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Smart Factory Implementation</h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Real-time machine monitoring</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Production tracking</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> OEE Monitoring</li>
+                </ul>
+            </div>
+            <div class="p-8 border border-zinc-100 rounded-xl hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-zinc-900 text-white rounded-lg flex items-center justify-center mb-6">
+                    <i data-lucide="zap" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Energy Monitoring</h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Machine-wise monitoring</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Shift-wise consumption</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Cost analysis dashboard</li>
+                </ul>
+            </div>
+            <div class="p-8 border border-zinc-100 rounded-xl hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-zinc-900 text-white rounded-lg flex items-center justify-center mb-6">
+                    <i data-lucide="cpu" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Industrial IoT Integration</h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> PLC Integration</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Sensor integration</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Gateway devices</li>
+                </ul>
+            </div>
+            <div class="p-8 border border-zinc-100 rounded-xl hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-zinc-900 text-white rounded-lg flex items-center justify-center mb-6">
+                    <i data-lucide="globe" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Web Development</h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Custom industrial portals</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Real-time data dashboards</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Cloud-based management</li>
+                </ul>
+            </div>
+            <div class="p-8 border border-zinc-100 rounded-xl hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-zinc-900 text-white rounded-lg flex items-center justify-center mb-6">
+                    <i data-lucide="smartphone" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Mobile App Development</h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> iOS & Android solutions</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Push notifications & alerts</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Remote machine control</li>
+                </ul>
+            </div>
+            <div class="p-8 border border-zinc-100 rounded-xl hover:shadow-xl transition-all group">
+                <div class="w-14 h-14 bg-zinc-900 text-white rounded-lg flex items-center justify-center mb-6">
+                    <i data-lucide="database" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">ERP Integration</h3>
+                <ul class="space-y-3 text-sm text-zinc-600">
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> SAP & Oracle connectivity</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Automated data syncing</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-zinc-900"></i> Shop floor to top floor</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions -->
+    <section id="solutions" class="py-24 px-6 bg-zinc-900 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-6xl font-bold tracking-tighter leading-tight">End-to-End <span class="text-zinc-400">Digital Ecosystem</span></h2>
+                    <p class="text-lg text-zinc-400 leading-relaxed">We provide a complete ecosystem of hardware, firmware, and cloud solutions designed to work in harmony.</p>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center text-white">
+                                <i data-lucide="cloud" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="font-bold">Cloud Dashboards</h4>
+                            <p class="text-sm text-zinc-500">Real-time data visualization accessible from anywhere.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center text-white">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="font-bold">Data Security</h4>
+                            <p class="text-sm text-zinc-500">Enterprise-grade encryption for your industrial data.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative aspect-square bg-zinc-800 rounded-3xl flex items-center justify-center p-12 overflow-hidden">
+                    <div class="absolute inset-0 opacity-10">
+                        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+                    </div>
+                    <i data-lucide="cpu" class="w-48 h-48 text-zinc-700 animate-pulse"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative order-2 md:order-1">
+                <div class="absolute -inset-4 bg-zinc-900/5 rounded-2xl -rotate-2"></div>
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=2070" class="relative rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="About CIPT">
+            </div>
+            <div class="space-y-8 order-1 md:order-2">
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tight">Leading the way in Industrial Digitalization</h2>
+                <p class="text-zinc-600 leading-relaxed text-lg">CIPT was founded to help traditional manufacturing industries embrace the power of data. We believe every factory can become a smart factory.</p>
+                <div class="grid grid-cols-2 gap-8 pt-4">
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold tracking-tighter text-zinc-900">10+</p>
+                        <p class="text-xs font-bold uppercase tracking-widest text-zinc-400 mt-2">Factories Digitized</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-bold tracking-tighter text-zinc-900">3+</p>
+                        <p class="text-xs font-bold uppercase tracking-widest text-zinc-400 mt-2">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 px-6 bg-zinc-50">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+            <div class="space-y-12">
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight">Get in Touch</h2>
+                    <p class="text-zinc-600 text-lg">Ready to transform your factory? Let's talk about your digital journey.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex gap-6 items-center">
+                        <div class="w-12 h-12 bg-white border border-zinc-200 rounded-lg flex items-center justify-center text-zinc-900 shadow-sm">
+                            <i data-lucide="phone" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-zinc-400">Call Us</p>
+                            <p class="font-bold text-zinc-900">+91 63740 70481</p>
+                            <p class="font-bold text-zinc-900">+91 96291 44391</p>
+                            <p class="font-bold text-zinc-900">+91 63829 34206</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 items-center">
+                        <div class="w-12 h-12 bg-white border border-zinc-200 rounded-lg flex items-center justify-center text-zinc-900 shadow-sm">
+                            <i data-lucide="mail" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-zinc-400">Email Us</p>
+                            <p class="font-bold text-zinc-900">info@cipt.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-8 md:p-12 rounded-2xl shadow-2xl border border-zinc-100">
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-zinc-500">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-zinc-200 rounded-sm focus:outline-none focus:ring-2 focus:ring-zinc-900 transition-all" placeholder="John Doe">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-zinc-500">Work Email</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-zinc-200 rounded-sm focus:outline-none focus:ring-2 focus:ring-zinc-900 transition-all" placeholder="john@company.com">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-zinc-500">Message</label>
+                        <textarea rows="4" required class="w-full px-4 py-3 border border-zinc-200 rounded-sm focus:outline-none focus:ring-2 focus:ring-zinc-900 transition-all resize-none" placeholder="Your requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-zinc-900 text-white py-4 rounded-sm font-bold hover:bg-zinc-800 transition-all flex items-center justify-center gap-2">
+                        Send Message
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-900 text-zinc-400 py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="space-y-6">
+                <div class="flex items-center gap-1 font-bold text-2xl tracking-tighter text-white">
+                    <span>CIPT</span>
+                    <div class="relative -mt-4 -ml-1">
+                        <i data-lucide="wifi" class="w-5 h-5 rotate-45"></i>
+                    </div>
+                </div>
+                <p class="text-sm leading-relaxed">Empowering traditional industries with cutting-edge IoT solutions. Transforming factories into smart, efficient hubs.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                    <li><a href="#solutions" class="hover:text-white transition-colors">Solutions</a></li>
+                    <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Services</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#services" class="hover:text-white transition-colors">Smart Factory</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Energy Monitoring</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">IoT Integration</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Web Development</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Mobile Apps</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">ERP Integration</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Contact</h4>
+                <p class="text-sm">info@cipt.com<br>+91 96291 44391</p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="hover:text-white"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-white"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-zinc-800 text-xs text-center">
+            <p>&copy; 2026 CIPT Industrial Digital Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/9629144391" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-all flex items-center justify-center">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
+

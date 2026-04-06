@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased text-zinc-900 bg-white font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.nav-scrolled {
+  @apply bg-white/90 backdrop-blur-md shadow-sm py-3;
+}
+
+.mobile-menu-active {
+  display: block !important;
+}
+
+@keyframes bar-grow {
+  from { height: 0; }
+  to { height: var(--target-height); }
+}
+
+.chart-bar {
+  @apply bg-zinc-900 w-full rounded-t-sm transition-all duration-1000;
+  animation: bar-grow 1s ease-out forwards;
+}
